@@ -1,0 +1,110 @@
+# Langue française pour Excel Analyzer
+# Copyright (C) 2024
+# @author Claude AI
+
+# Module
+Module500100Name = Excel Analyzer
+Module500100Desc = Module d'analyse de fichiers transactionnels Excel
+
+# Menu
+ExcelAnalyzer = Analyseur Excel
+ImportFile = Importer un fichier
+MyAnalyses = Mes analyses
+Statistics = Statistiques
+
+# Pages
+UploadExcelFile = Importer un fichier Excel
+SelectFile = Sélectionner un fichier
+SupportedFormats = Formats supportés: Excel (.xlsx, .xls) et CSV (.csv)
+ColumnMapping = Mapping des colonnes
+DateColumn = Colonne Date
+DescriptionColumn = Colonne Description
+DebitColumn = Colonne Débit
+CreditColumn = Colonne Crédit
+BalanceColumn = Colonne Solde
+CategoryColumn = Colonne Catégorie
+Analyze = Analyser
+StartAnalysis = Démarrer l'analyse
+
+# Results
+AnalysisResults = Résultats de l'analyse
+Summary = Résumé
+TotalTransactions = Total transactions
+TotalCredits = Total crédits
+TotalDebits = Total débits
+Balance = Solde
+AverageTransaction = Transaction moyenne
+Period = Période
+From = Du
+To = Au
+
+# Categories
+ByCategory = Par catégorie
+CategoryName = Catégorie
+TransactionCount = Nombre de transactions
+TotalAmount = Montant total
+NetAmount = Montant net
+
+# Monthly Stats
+MonthlyStatistics = Statistiques mensuelles
+Month = Mois
+MonthlyCredits = Crédits mensuels
+MonthlyDebits = Débits mensuels
+MonthlyBalance = Solde mensuel
+
+# Top lists
+TopExpenses = Top dépenses
+TopIncomes = Top revenus
+Date = Date
+Description = Description
+Amount = Montant
+Type = Type
+
+# Export
+Export = Exporter
+ExportCSV = Exporter en CSV
+ExportJSON = Exporter en JSON
+ExportPDF = Exporter en PDF
+DownloadReport = Télécharger le rapport
+
+# Status
+Draft = Brouillon
+Validated = Validé
+Canceled = Annulé
+
+# Actions
+Create = Créer
+Modify = Modifier
+Delete = Supprimer
+Validate = Valider
+Cancel = Annuler
+Save = Sauvegarder
+SaveAnalysis = Sauvegarder l'analyse
+
+# Messages
+AnalysisCreated = Analyse créée avec succès
+AnalysisDeleted = Analyse supprimée avec succès
+FileUploaded = Fichier importé avec succès
+AnalysisError = Erreur lors de l'analyse
+NoFileSelected = Aucun fichier sélectionné
+InvalidFileFormat = Format de fichier invalide
+NoTransactionsFound = Aucune transaction trouvée
+ConfirmDelete = Êtes-vous sûr de vouloir supprimer cette analyse ?
+
+# Charts
+Charts = Graphiques
+PieChart = Diagramme circulaire
+BarChart = Diagramme en barres
+LineChart = Graphique linéaire
+EvolutionChart = Évolution temporelle
+CategoryDistribution = Répartition par catégorie
+MonthlyEvolution = Évolution mensuelle
+
+# Filter
+Filter = Filtrer
+DateFrom = Date de début
+DateTo = Date de fin
+MinAmount = Montant minimum
+MaxAmount = Montant maximum
+ApplyFilter = Appliquer le filtre
+ResetFilter = Réinitialiser

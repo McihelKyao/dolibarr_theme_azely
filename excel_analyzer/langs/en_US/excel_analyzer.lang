@@ -1,0 +1,110 @@
+# English language for Excel Analyzer
+# Copyright (C) 2024
+# @author Claude AI
+
+# Module
+Module500100Name = Excel Analyzer
+Module500100Desc = Module for analyzing transactional Excel files
+
+# Menu
+ExcelAnalyzer = Excel Analyzer
+ImportFile = Import file
+MyAnalyses = My analyses
+Statistics = Statistics
+
+# Pages
+UploadExcelFile = Upload Excel file
+SelectFile = Select file
+SupportedFormats = Supported formats: Excel (.xlsx, .xls) and CSV (.csv)
+ColumnMapping = Column mapping
+DateColumn = Date column
+DescriptionColumn = Description column
+DebitColumn = Debit column
+CreditColumn = Credit column
+BalanceColumn = Balance column
+CategoryColumn = Category column
+Analyze = Analyze
+StartAnalysis = Start analysis
+
+# Results
+AnalysisResults = Analysis results
+Summary = Summary
+TotalTransactions = Total transactions
+TotalCredits = Total credits
+TotalDebits = Total debits
+Balance = Balance
+AverageTransaction = Average transaction
+Period = Period
+From = From
+To = To
+
+# Categories
+ByCategory = By category
+CategoryName = Category
+TransactionCount = Transaction count
+TotalAmount = Total amount
+NetAmount = Net amount
+
+# Monthly Stats
+MonthlyStatistics = Monthly statistics
+Month = Month
+MonthlyCredits = Monthly credits
+MonthlyDebits = Monthly debits
+MonthlyBalance = Monthly balance
+
+# Top lists
+TopExpenses = Top expenses
+TopIncomes = Top incomes
+Date = Date
+Description = Description
+Amount = Amount
+Type = Type
+
+# Export
+Export = Export
+ExportCSV = Export to CSV
+ExportJSON = Export to JSON
+ExportPDF = Export to PDF
+DownloadReport = Download report
+
+# Status
+Draft = Draft
+Validated = Validated
+Canceled = Canceled
+
+# Actions
+Create = Create
+Modify = Modify
+Delete = Delete
+Validate = Validate
+Cancel = Cancel
+Save = Save
+SaveAnalysis = Save analysis
+
+# Messages
+AnalysisCreated = Analysis created successfully
+AnalysisDeleted = Analysis deleted successfully
+FileUploaded = File uploaded successfully
+AnalysisError = Error during analysis
+NoFileSelected = No file selected
+InvalidFileFormat = Invalid file format
+NoTransactionsFound = No transactions found
+ConfirmDelete = Are you sure you want to delete this analysis?
+
+# Charts
+Charts = Charts
+PieChart = Pie chart
+BarChart = Bar chart
+LineChart = Line chart
+EvolutionChart = Time evolution
+CategoryDistribution = Category distribution
+MonthlyEvolution = Monthly evolution
+
+# Filter
+Filter = Filter
+DateFrom = Start date
+DateTo = End date
+MinAmount = Minimum amount
+MaxAmount = Maximum amount
+ApplyFilter = Apply filter
+ResetFilter = Reset
